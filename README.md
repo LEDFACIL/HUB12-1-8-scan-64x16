@@ -15,16 +15,20 @@ Hoja de cálculo para generar los valores de los elementos del arreglo -> https:
 
 ![Ejemplo hoja de cálculo](https://github.com/LEDFACIL/HUB12-1-8-scan-64x16/blob/main/HC.jpg)
 
-Si compartís, por favor respetá la autoría de este contenido.
-
-Para descargar todos estos recursos de una sola vez, ir al botón verde arriba a la derecha "Code" y luego en el menú que se despliega seleccionar "Download ZIP".
-
-Éxito con eso!!!
-
-Damián G. Lasso -> https://ledfacil.com.ar/ & https://lasso-tech.com/
-
 ![Front](https://github.com/LEDFACIL/HUB12-1-8-scan-64x16/blob/main/front1.jpeg)
 
 ![Back](https://github.com/LEDFACIL/HUB12-1-8-scan-64x16/blob/main/back1.jpeg)
 
 ![Resultado](https://github.com/LEDFACIL/HUB12-1-8-scan-64x16/blob/main/example.jpg)
+
+📌Si compartís, por favor respetá la autoría de este contenido, sería un buen gesto dejar un enlace al repo. 😉
+
+📌Podés encontrarme [acá](https://lasso-tech.com/contacto/).
+
+📌Para descargar todos estos recursos de una sola vez, ir al botón verde arriba a la derecha "Code" y luego en el menú que se despliega seleccionar "Download ZIP".
+
+💪 Éxito con eso!!!
+
+---
+
+### 🤓 By **Damián G. Lasso** 🌐 [LASSO-TECH](https://lasso-tech.com/) Electrónica aplicada & soluciones.
